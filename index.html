@@ -65,16 +65,17 @@ h2 em{color:var(--magenta)}
 
 /* NÚMEROS */
 #numeros{background:var(--papel)}
-.ingressos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:24px}
+.ingressos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:24px}
 .ingresso{display:flex;flex-direction:column;background:#fff;border:1px solid #e4d5c7;border-radius:10px;padding:22px 20px 20px;position:relative;text-decoration:none;transition:.2s}
 .ingresso:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(74,10,34,.12)}
 
 .ingresso .rede{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--cinza);font-weight:700}
-.ingresso b{display:block;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(36px,4vw,52px);color:var(--cortina);line-height:1.05;margin:10px 0 4px}
+.ingresso b{display:block;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(32px,3.2vw,44px);color:var(--cortina);line-height:1.05;margin:10px 0 4px}
 .ingresso .det{font-size:14px;color:var(--cinza);margin-bottom:18px}
 .ingresso .ver{display:block;margin-top:auto;padding-top:14px;border-top:2px dashed #e4d5c7;font-size:13px;font-weight:700;color:var(--magenta)}
 .fonte{font-size:12px;color:var(--cinza);margin-top:18px}
-@media(max-width:900px){.ingressos{grid-template-columns:1fr 1fr}}
+@media(max-width:1100px){.ingressos{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.ingressos{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.ingressos{grid-template-columns:1fr}}
 
 /* QUEM É */
@@ -149,12 +150,13 @@ h2 em{color:var(--magenta)}
       <h1>GABI<span>Lins</span></h1>
       <p class="lead">Cantora e compositora baiana de pop dramático. Estética teatral, emoção à flor da pele e uma artista que faz de cada post um espetáculo.</p>
       <div class="destaque">
-        <div><b>65 mil</b><small>seguidores no TikTok</small></div>
-        <div><b>1,2 mi</b><small>curtidas no TikTok</small></div>
+        <div><b>+107 mil</b><small>seguidores nas redes</small></div>
+        <div><b>+1,8 mi</b><small>curtidas e views</small></div>
       </div>
       <div class="btns">
         <a class="btn cheio" href="https://www.tiktok.com/@gabialins" target="_blank" rel="noopener">TikTok ↗</a>
         <a class="btn" href="https://www.instagram.com/gabialins/" target="_blank" rel="noopener">Instagram ↗</a>
+        <a class="btn" href="https://www.youtube.com/@GabiLins" target="_blank" rel="noopener">YouTube ↗</a>
         <a class="btn" href="https://open.spotify.com/intl-pt/artist/6AntiZOHajTmgPhdLGKYNm" target="_blank" rel="noopener">Spotify ↗</a>
       </div>
     </div>
@@ -181,6 +183,11 @@ h2 em{color:var(--magenta)}
         <span class="det">seguidores no @gabialins</span>
         <span class="ver">Ver perfil ↗</span>
       </a>
+      <a class="ingresso" href="https://www.youtube.com/@GabiLins" target="_blank" rel="noopener">
+        <span class="rede">YouTube</span><b>5,3 mil</b>
+        <span class="det">inscritos e 693 mil visualizações no canal</span>
+        <span class="ver">Ver canal ↗</span>
+      </a>
       <a class="ingresso" href="https://open.spotify.com/intl-pt/artist/6AntiZOHajTmgPhdLGKYNm" target="_blank" rel="noopener">
         <span class="rede">Spotify</span><b>20,1 mil</b>
         <span class="det">ouvintes mensais</span>
@@ -192,7 +199,7 @@ h2 em{color:var(--magenta)}
         <span class="ver">Ouvir ↗</span>
       </a>
     </div>
-    <p class="fonte">Fonte: perfis oficiais no TikTok, Instagram e Spotify, dezembro de 2026.</p>
+    <p class="fonte">Fonte: perfis oficiais no TikTok, Instagram, YouTube e Spotify, dezembro de 2026.</p>
   </div>
 </section>
 
