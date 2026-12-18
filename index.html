@@ -11,8 +11,10 @@
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;1,6..96,400;1,6..96,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:'Fraunces';src:url(fraunces.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'Fraunces';src:url(fraunces-italic.woff2) format('woff2');font-weight:100 900;font-style:italic;font-display:swap}
 :root{
   --vinho:#4a0a22; --cortina:#6e0f30; --magenta:#c01a6e; --rosa:#f3c6d8;
   --papel:#f6eee4; --tinta:#1d0a12; --ouro:#c8a25e; --cinza:#6b5a60;
@@ -22,11 +24,11 @@ html{scroll-behavior:smooth}
 body{font-family:'DM Sans',system-ui,sans-serif;color:var(--tinta);background:var(--papel);line-height:1.5;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 img{display:block;max-width:100%}
-.serif{font-family:'Bodoni Moda',Georgia,serif}
+.serif{font-family:'Fraunces',Georgia,serif}
 
 /* NAV */
 nav{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px clamp(18px,4vw,48px);background:rgba(74,10,34,.92);backdrop-filter:blur(8px);color:var(--papel)}
-nav .logo{font-family:'Bodoni Moda',serif;font-style:italic;font-weight:700;font-size:20px;letter-spacing:.5px;text-decoration:none}
+nav .logo{font-family:'Fraunces',serif;font-style:italic;font-weight:700;font-size:20px;letter-spacing:.5px;text-decoration:none}
 nav ul{display:flex;gap:22px;list-style:none;font-size:13px;letter-spacing:1.5px;text-transform:uppercase}
 nav ul a{text-decoration:none;opacity:.85}
 nav ul a:hover{opacity:1;color:var(--rosa)}
@@ -36,7 +38,7 @@ section{min-height:100vh;padding:96px clamp(18px,5vw,64px) 56px;display:flex;fle
 .wrap{max-width:1180px;margin:0 auto;width:100%}
 .ato{font-size:12px;letter-spacing:4px;text-transform:uppercase;color:var(--magenta);font-weight:700;margin-bottom:14px;display:flex;align-items:center;gap:12px}
 .ato::before{content:"";width:34px;height:1px;background:currentColor}
-h2{font-family:'Bodoni Moda',serif;font-weight:400;font-size:clamp(34px,5vw,60px);line-height:1.05;margin-bottom:18px}
+h2{font-family:'Fraunces',serif;font-weight:500;letter-spacing:-.5px;font-size:clamp(34px,5vw,60px);line-height:1.05;margin-bottom:18px}
 h2 em{color:var(--magenta)}
 
 /* ABERTURA */
@@ -44,12 +46,12 @@ h2 em{color:var(--magenta)}
 #abertura::before,#abertura::after{content:"";position:absolute;top:0;bottom:0;width:7vw;max-width:90px;background:repeating-linear-gradient(90deg,#3a0619 0 10px,#5a0c28 10px 22px,#3a0619 22px 30px);box-shadow:0 0 40px rgba(0,0,0,.6)}
 #abertura::before{left:0}#abertura::after{right:0}
 .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,64px);align-items:center;position:relative;z-index:1;padding:0 4vw}
-.anuncio{font-family:'Bodoni Moda',serif;font-style:italic;font-size:clamp(16px,1.6vw,20px);color:var(--rosa);margin-bottom:10px}
-.hero h1{font-family:'Bodoni Moda',serif;font-weight:700;font-size:clamp(64px,10vw,140px);line-height:.88;letter-spacing:-2px}
-.hero h1 span{display:block;font-style:italic;font-weight:400;color:var(--rosa)}
+.anuncio{font-family:'Fraunces',serif;font-style:italic;font-size:clamp(16px,1.6vw,20px);color:var(--rosa);margin-bottom:10px}
+.hero h1{font-family:'Fraunces',serif;font-weight:700;font-size:clamp(64px,10vw,140px);line-height:.92;letter-spacing:-1px}
+.hero h1 span{display:block;font-style:italic;font-weight:500;color:var(--rosa)}
 .hero p.lead{font-size:clamp(16px,1.5vw,19px);max-width:470px;margin:22px 0 26px;opacity:.92}
 .destaque{display:flex;gap:28px;flex-wrap:wrap;margin-bottom:28px}
-.destaque div b{font-family:'Bodoni Moda',serif;font-size:clamp(34px,4vw,48px);font-weight:700;display:block;line-height:1;color:#fff}
+.destaque div b{font-family:'Fraunces',serif;font-size:clamp(34px,4vw,48px);font-weight:700;display:block;line-height:1;color:#fff}
 .destaque div small{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--ouro)}
 .btns{display:flex;gap:12px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;border:1.5px solid currentColor;transition:.2s}
@@ -64,13 +66,13 @@ h2 em{color:var(--magenta)}
 /* NÚMEROS */
 #numeros{background:var(--papel)}
 .ingressos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:24px}
-.ingresso{background:#fff;border:1px solid #e4d5c7;border-radius:10px;padding:22px 20px 20px;position:relative;text-decoration:none;transition:.2s}
+.ingresso{display:flex;flex-direction:column;background:#fff;border:1px solid #e4d5c7;border-radius:10px;padding:22px 20px 20px;position:relative;text-decoration:none;transition:.2s}
 .ingresso:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(74,10,34,.12)}
-.ingresso::after{content:"";position:absolute;left:12px;right:12px;bottom:58px;border-top:2px dashed #e4d5c7}
+
 .ingresso .rede{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--cinza);font-weight:700}
-.ingresso b{display:block;font-family:'Bodoni Moda',serif;font-size:clamp(36px,4vw,52px);color:var(--cortina);line-height:1.05;margin:10px 0 4px}
-.ingresso .det{font-size:14px;color:var(--cinza);min-height:42px}
-.ingresso .ver{display:block;margin-top:28px;font-size:13px;font-weight:700;color:var(--magenta)}
+.ingresso b{display:block;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(36px,4vw,52px);color:var(--cortina);line-height:1.05;margin:10px 0 4px}
+.ingresso .det{font-size:14px;color:var(--cinza);margin-bottom:18px}
+.ingresso .ver{display:block;margin-top:auto;padding-top:14px;border-top:2px dashed #e4d5c7;font-size:13px;font-weight:700;color:var(--magenta)}
 .fonte{font-size:12px;color:var(--cinza);margin-top:18px}
 @media(max-width:900px){.ingressos{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.ingressos{grid-template-columns:1fr}}
@@ -97,7 +99,7 @@ h2 em{color:var(--magenta)}
 .video img{width:100%;height:100%;object-fit:cover;opacity:.82;transition:.3s}
 .video:hover img{opacity:1;transform:scale(1.04)}
 .video .info{position:absolute;inset:auto 0 0 0;padding:16px;background:linear-gradient(transparent,rgba(29,10,18,.92))}
-.video b{font-family:'Bodoni Moda',serif;font-size:30px;display:block;line-height:1}
+.video b{font-family:'Fraunces',serif;font-size:30px;display:block;line-height:1}
 .video small{font-size:12px;letter-spacing:1.5px;text-transform:uppercase}
 .video .play{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;background:rgba(246,238,228,.92);color:var(--vinho);display:grid;place-items:center;font-size:14px}
 @media(max-width:900px){.palco{grid-template-columns:1fr 1fr}}
@@ -106,8 +108,8 @@ h2 em{color:var(--magenta)}
 #marcas{background:var(--papel)}
 .atos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:22px}
 .atos article{background:#fff;border-radius:10px;padding:24px 20px;border-top:4px solid var(--magenta)}
-.atos .num{font-family:'Bodoni Moda',serif;font-style:italic;color:var(--magenta);font-size:22px}
-.atos h3{font-family:'Bodoni Moda',serif;font-size:23px;font-weight:700;margin:6px 0 8px;color:var(--vinho);line-height:1.15}
+.atos .num{font-family:'Fraunces',serif;font-style:italic;color:var(--magenta);font-size:22px}
+.atos h3{font-family:'Fraunces',serif;font-size:23px;font-weight:700;margin:6px 0 8px;color:var(--vinho);line-height:1.15}
 .atos p{font-size:14.5px;color:#4a3a40}
 .nichos{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .nichos span{padding:8px 16px;border-radius:999px;background:var(--rosa);color:var(--vinho);font-size:13.5px;font-weight:700}
@@ -122,7 +124,7 @@ h2 em{color:var(--magenta)}
 #bis .btns{justify-content:center}
 #bis .btn{color:var(--papel)}
 .assina{margin-top:40px;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--ouro)}
-.assina b{font-family:'Bodoni Moda',serif;font-style:italic;letter-spacing:0;text-transform:none;font-size:18px;color:var(--papel)}
+.assina b{font-family:'Fraunces',serif;font-style:italic;letter-spacing:0;text-transform:none;font-size:18px;color:var(--papel)}
 </style>
 </head>
 <body>
